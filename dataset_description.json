@@ -12,7 +12,7 @@
   "GeneratedBy": [
     {
       "Name": "Manual BIDS conversion",
-      "Description": "Raw per-run CSV exports from OpenViBE/custom Python acquisition software were converted to BrainVision format and reorganized into BIDS. See ../code/ for the conversion script and ../sourcedata/ for the original CSV exports (shared across Dataset_A, Dataset_B and Dataset_C)."
+      "Description": "Raw per-run CSV exports from OpenViBE/custom Python acquisition software were converted to BrainVision format and reorganized into BIDS. In this standalone NEMAR deposit of Dataset B (Open-loop), conversion scripts and source CSV exports are hosted in the upstream parent Zenodo archive (https://zenodo.org/records/23371567) alongside sibling Dataset A (nm001095) and Dataset C (nm001098)."
     }
   ],
   "SourceDatasets": [
@@ -22,7 +22,7 @@
     }
   ],
   "License": "CC-BY-4.0",
-  "Version": "1.0.0",
+  "Version": "2.5.1",
   "Authors": [
     "Quiroga Forero, Alejandro",
     "Acevedo, Rubén Carlos",
