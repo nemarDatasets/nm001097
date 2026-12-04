@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Motor BCI Dataset - Dataset B (Open-loop)",
+  "description": "EEG recordings from 30 healthy volunteers performing the open-loop stage of a simulated motor-rehabilitation brain-computer interface (BCI) protocol. Participants carried out cued upper-limb (hand) and lower-limb (foot) movements with the dominant limb while 32-channel EEG was recorded. This is one of three sibling datasets from the same session, alongside the calibration and closed-loop stages, and is a BIDS conversion of a Zenodo release.",
+  "methods_description": "32-channel EEG was recorded with passive Ag/AgCl electrodes (ANT Neuro waveguard cap, extended 10-10 system) and an ANT Neuro eego amplifier (24-bit, DC-coupled) at 500 Hz, with a CPz reference and AFz ground. Participants moved the dominant hand (upper task) or foot (lower task) after an audible beep. Movement cues lasted 2.5 s and were followed by a random rest interval of 5-6 s, with 3 runs per task. An event-synchronisation system generated TTL-triggered markers on the amplifier from on-screen cue changes.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Quiroga Forero, Alejandro": {
       "orcid": "0000-0002-3657-1142",
@@ -38,6 +43,32 @@
       ]
     }
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "Brain-Computer Interfaces",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
+    },
+    {
+      "term": "motor imagery"
+    },
+    {
+      "term": "motor intention"
+    },
+    {
+      "term": "open-loop"
+    },
+    {
+      "term": "rehabilitation"
+    },
+    {
+      "term": "upper and lower limb movement"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.17980607",
@@ -70,14 +101,11 @@
       "award_number": "PICT 2017-4596"
     }
   ],
-  "title": "Motor BCI Dataset - Dataset B (Open-loop)",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "1.16 GB (362 files)"
   ],
@@ -88,31 +116,8 @@
     ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "description": "EEG recordings from 30 healthy volunteers performing the open-loop stage of a simulated motor-rehabilitation brain-computer interface (BCI) protocol. Participants carried out hand (upper) and foot (lower) motor tasks with the dominant limb while 32-channel EEG was recorded at 500 Hz. The dataset is one of three sibling BIDS datasets (calibration, open-loop, closed-loop) from the same session and includes event annotations, channel quality information and technical validation.",
-  "methods_description": "32-channel EEG was recorded with passive Ag/AgCl electrodes (ANT Neuro waveguard cap, extended 10-10 system) and an ANT Neuro eego amplifier at 500 Hz, with CPz reference and AFz ground. Participants performed cued movements with the dominant hand or foot. Each cue lasted 2.5 s and was followed by a random rest of 5-6 s, across 3 runs per task. TTL-triggered markers synchronised to on-screen cues were stored as events.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "brain-computer interface"
-    },
-    {
-      "term": "motor intention"
-    },
-    {
-      "term": "rehabilitation"
-    },
-    {
-      "term": "open-loop"
-    },
-    {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
-    }
-  ],
-  "source_hash": "830f663788d0a3511c8fe060ecfac72206be7a647f1a71e2b2cf52270e7841c6"
+  "source_hash": "bc91c12f5dceea59ae57d043f13220f51a4b08d5c641fef9e7bda7a0f05ed142"
 }
