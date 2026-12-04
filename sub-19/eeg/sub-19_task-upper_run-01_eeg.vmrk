@@ -1,0 +1,34 @@
+Brain Vision Data Exchange Marker File, Version 1.0
+; Exported using pybv 0.8.1
+
+[Common Infos]
+Codepage=UTF-8
+DataFile=sub-19_task-upper_run-01_eeg.eeg
+
+[Marker Infos]
+; Each entry: Mk<Marker number>=<Type>,<Description>,<Position in data points>,
+;             <Size in data points>, <Channel number (0 = marker is related to all channels)>
+;             <Date (YYYYMMDDhhmmssuuuuuu)>
+; Fields are delimited by commas, some fields might be omitted (empty).
+; Commas in type or description text are coded as "\1".
+Mk1=Comment,Rest,6311,1,0
+Mk2=Comment,Right,7786,1,0
+Mk3=Comment,Rest,9088,1,0
+Mk4=Comment,Right,11690,1,0
+Mk5=Comment,Rest,12992,1,0
+Mk6=Comment,Right,15485,1,0
+Mk7=Comment,Rest,16787,1,0
+Mk8=Comment,Right,19398,1,0
+Mk9=Comment,Rest,20699,1,0
+Mk10=Comment,Right,23393,1,0
+Mk11=Comment,Rest,24695,1,0
+Mk12=Comment,Right,27247,1,0
+Mk13=Comment,Rest,28549,1,0
+Mk14=Comment,Right,31351,1,0
+Mk15=Comment,Rest,32653,1,0
+Mk16=Comment,Right,35155,1,0
+Mk17=Comment,Rest,36456,1,0
+Mk18=Comment,Right,39159,1,0
+Mk19=Comment,Rest,40460,1,0
+Mk20=Comment,Right,43213,1,0
+Mk21=Comment,Rest,44514,1,0
