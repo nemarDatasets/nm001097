@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Motor BCI Dataset - Dataset B (Open-loop)",
-  "description": "EEG recordings from 30 healthy volunteers performing the open-loop stage of a simulated motor-rehabilitation brain-computer interface (BCI) protocol. Participants carried out cued upper-limb (hand) and lower-limb (foot) movements with the dominant limb while 32-channel EEG was recorded. This is one of three sibling datasets from the same session, alongside the calibration and closed-loop stages, and is a BIDS conversion of a Zenodo release.",
-  "methods_description": "32-channel EEG was recorded with passive Ag/AgCl electrodes (ANT Neuro waveguard cap, extended 10-10 system) and an ANT Neuro eego amplifier (24-bit, DC-coupled) at 500 Hz, with a CPz reference and AFz ground. Participants moved the dominant hand (upper task) or foot (lower task) after an audible beep. Movement cues lasted 2.5 s and were followed by a random rest interval of 5-6 s, with 3 runs per task. An event-synchronisation system generated TTL-triggered markers on the amplifier from on-screen cue changes.",
+  "description": "EEG recordings from 30 healthy volunteers performing the open-loop stage of a simulated motor-rehabilitation brain-computer interface protocol. Participants carried out cued movements with the dominant hand (upper task) or foot (lower task) while 32-channel EEG was recorded at 500 Hz. The dataset is one of three sibling BIDS datasets from the same session, and it includes event annotations and documented data-quality notes.",
+  "methods_description": "32-channel EEG was recorded with passive Ag/AgCl electrodes (ANT Neuro waveguard cap, extended 10-10 system) and an ANT Neuro eego amplifier (24-bit, DC-coupled) at 500 Hz, with CPz reference and AFz ground. An audible beep cued movement onset. Movement cues lasted 2.5 s and were followed by a random rest interval of 5-6 s, with 3 runs per task. TTL-triggered markers from an event-synchronisation system were saved as events.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -60,13 +60,12 @@
       "term": "motor intention"
     },
     {
+      "term": "Rehabilitation",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D012046"
+    },
+    {
       "term": "open-loop"
-    },
-    {
-      "term": "rehabilitation"
-    },
-    {
-      "term": "upper and lower limb movement"
     }
   ],
   "related_identifiers": [
