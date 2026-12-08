@@ -6,6 +6,25 @@
   "methods_description": "32-channel EEG was recorded with passive Ag/AgCl electrodes (ANT Neuro waveguard cap, extended 10-10 system) and an ANT Neuro eego amplifier (24-bit, DC-coupled) at 500 Hz, with CPz reference and AFz ground. An audible beep cued movement onset. Movement cues lasted 2.5 s and were followed by a random rest interval of 5-6 s, with 3 runs per task. TTL-triggered markers from an event-synchronisation system were saved as events.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "sizes": [
+    "1.2 GB (362 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk",
+    ".yml"
+  ],
+  "source_hash": "bc91c12f5dceea59ae57d043f13220f51a4b08d5c641fef9e7bda7a0f05ed142",
   "authors": {
     "Quiroga Forero, Alejandro": {
       "orcid": "0000-0002-3657-1142",
@@ -99,24 +118,5 @@
       "funder_name": "Agencia Nacional de Promoción Científica y Tecnológica (ANPCyT)",
       "award_number": "PICT 2017-4596"
     }
-  ],
-  "resource_type_general": "Dataset",
-  "resource_type_specific": "EEG Dataset",
-  "modalities": [
-    "eeg"
-  ],
-  "sizes": [
-    "1.16 GB (362 files)"
-  ],
-  "formats": [
-    ".eeg",
-    ".html",
-    ".json",
-    ".md",
-    ".tsv",
-    ".vhdr",
-    ".vmrk",
-    ".yml"
-  ],
-  "source_hash": "bc91c12f5dceea59ae57d043f13220f51a4b08d5c641fef9e7bda7a0f05ed142"
+  ]
 }
