@@ -2,29 +2,10 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "An annotated 32-channel EEG dataset of hand and ankle motor tasks for brain-computer interface feature-extraction benchmarking",
-  "description": "EEG recordings from 30 healthy volunteers performing the open-loop stage of a simulated motor-rehabilitation brain-computer interface protocol. Participants carried out cued movements with the dominant hand (upper task) or foot (lower task) while 32-channel EEG was recorded at 500 Hz. The dataset is one of three sibling BIDS datasets from the same session, and it includes event annotations and documented data-quality notes.",
-  "methods_description": "32-channel EEG was recorded with passive Ag/AgCl electrodes (ANT Neuro waveguard cap, extended 10-10 system) and an ANT Neuro eego amplifier (24-bit, DC-coupled) at 500 Hz, with CPz reference and AFz ground. An audible beep cued movement onset. Movement cues lasted 2.5 s and were followed by a random rest interval of 5-6 s, with 3 runs per task. TTL-triggered markers from an event-synchronisation system were saved as events.",
+  "description": "A 32-channel EEG dataset from 30 healthy volunteers performing hand (upper limb) and ankle/foot (lower limb) motor tasks in the open-loop stage of a simulated motor-rehabilitation brain-computer interface protocol. This deposit contains Task B, the auditory open-loop task, which was drawn from the same acquisition session as the calibration and closed-loop tasks. Recordings are provided in BIDS with event annotations, channel quality information and documented data-quality issues, to support benchmarking of BCI feature-extraction methods.",
+  "methods_description": "EEG was recorded with a 32-channel ANT Neuro waveguard cap (extended 10-10 system, passive Ag/AgCl electrodes) and an ANT Neuro eego amplifier at 500 Hz, with a CPz reference and AFz ground. Participants performed movements with the dominant hand or foot, each cued by an audible beep. Cues lasted 2.5 s and were followed by a random rest of 5-6 s, over 3 runs per task. TTL-triggered markers from an event-synchronisation system were stored as events.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
-  "resource_type_general": "Dataset",
-  "resource_type_specific": "EEG Dataset",
-  "modalities": [
-    "eeg"
-  ],
-  "sizes": [
-    "1.2 GB (362 files)"
-  ],
-  "formats": [
-    ".eeg",
-    ".html",
-    ".json",
-    ".md",
-    ".tsv",
-    ".vhdr",
-    ".vmrk",
-    ".yml"
-  ],
-  "source_hash": "bc91c12f5dceea59ae57d043f13220f51a4b08d5c641fef9e7bda7a0f05ed142",
   "authors": {
     "Quiroga Forero, Alejandro": {
       "orcid": "0000-0002-3657-1142",
@@ -69,22 +50,22 @@
     {
       "term": "Brain-Computer Interfaces",
       "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
       "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
     },
     {
       "term": "motor imagery"
     },
     {
-      "term": "motor intention"
+      "term": "motor execution"
     },
     {
-      "term": "Rehabilitation",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D012046"
+      "term": "rehabilitation"
     },
     {
-      "term": "open-loop"
+      "term": "open-loop BCI"
+    },
+    {
+      "term": "feature extraction"
     }
   ],
   "related_identifiers": [
@@ -102,16 +83,40 @@
       "identifier": "https://nemar.org/dataset/nm001097",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.5281/zenodo.17980608",
+      "identifier_type": "DOI",
+      "relation_type": "References"
     }
   ],
   "funding_references": [
     {
-      "funder_name": "Universidad Nacional de Entre Ríos (UNER)",
+      "funder_name": "Universidad Nacional de Entre Ríos",
       "award_number": "PID-UNER 6235"
     },
     {
-      "funder_name": "Agencia Nacional de Promoción Científica y Tecnológica (ANPCyT)",
+      "funder_name": "Agencia Nacional de Promoción Científica y Tecnológica",
       "award_number": "PICT 2017-4596"
     }
-  ]
+  ],
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "sizes": [
+    "1.16 GB (362 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk",
+    ".yml"
+  ],
+  "source_hash": "ec32e83a736ee4899fe6af523f928340c0fbecede1a92d46d98fe3e0e24191bb"
 }
