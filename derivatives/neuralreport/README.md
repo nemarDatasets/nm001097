@@ -1,6 +1,6 @@
 # NeuralReport Quality Control & Feasibility Report
 
-Automated signal quality and feasibility summary for `Motor BCI Dataset - Dataset B (Open-loop)`.
+Automated signal quality and feasibility summary for `An annotated 32-channel EEG dataset of hand and ankle motor tasks for brain-computer interface feature-extraction benchmarking`.
 
 - **QC Status**: PASSED
 - **Modality**: EEG

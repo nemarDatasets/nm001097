@@ -1,5 +1,5 @@
 {
-  "Name": "Motor BCI Dataset - Dataset B (Open-loop)",
+  "Name": "An annotated 32-channel EEG dataset of hand and ankle motor tasks for brain-computer interface feature-extraction benchmarking",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "EthicsApprovals": [
@@ -12,24 +12,26 @@
   "GeneratedBy": [
     {
       "Name": "Manual BIDS conversion",
-      "Description": "Raw per-run CSV exports from OpenViBE/custom Python acquisition software were converted to BrainVision format and reorganized into BIDS. In this standalone NEMAR deposit of Dataset B (Open-loop), conversion scripts and source CSV exports are hosted in the upstream parent Zenodo archive (https://zenodo.org/records/23371567) alongside sibling Dataset A (nm001095) and Dataset C (nm001098)."
+      "Description": "Raw per-run CSV exports from OpenViBE/custom Python acquisition software were converted to BrainVision format and reorganized into BIDS. This standalone NEMAR deposit contains Dataset B (Task B: auditory open-loop task, Dataset_B.zip), drawn from the same 30-person acquisition cohort as companion Tasks A (calibration) and C (closed-loop) in the upstream Zenodo v2 release (https://zenodo.org/records/23371567, doi:10.5281/zenodo.23371567)."
     }
   ],
   "SourceDatasets": [
     {
-      "DOI": "10.5281/zenodo.17980607",
-      "URL": "https://zenodo.org/records/23371567"
+      "DOI": "10.5281/zenodo.23371567",
+      "URL": "https://zenodo.org/records/23371567",
+      "Version": "2"
     }
   ],
   "License": "CC-BY-4.0",
-  "Version": "2.5.1",
+  "Version": "2.5.2",
   "Authors": [
     "Quiroga Forero, Alejandro",
     "Acevedo, Rubén Carlos",
     "Rufiner, Hugo Leonardo"
   ],
   "ReferencesAndLinks": [
-    "https://zenodo.org/records/23371567"
+    "https://zenodo.org/records/23371567",
+    "https://doi.org/10.5281/zenodo.23371567"
   ],
-  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+  "HowToAcknowledge": "Please cite Quiroga Forero, A., Acevedo, R. C., & Rufiner, H. L. (2026). \"An annotated 32-channel EEG dataset of hand and ankle motor tasks for brain-computer interface feature-extraction benchmarking.\" (Version 2). Zenodo. https://doi.org/10.5281/zenodo.23371567."
 }

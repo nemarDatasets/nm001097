@@ -1,3 +1,8 @@
+2.5.2 2026-12-11
+  - Pinned exact Zenodo v2 DOI 10.5281/zenodo.23371567 (Version "2") in SourceDatasets, ReferencesAndLinks, HowToAcknowledge, sourcedata/README, and .nemar/metadata.json (replacing concept DOI 10.5281/zenodo.17980607 per UID 223122).
+  - Set Name to the exact published Zenodo v2 dataset title ("An annotated 32-channel EEG dataset of hand and ankle motor tasks for brain-computer interface feature-extraction benchmarking") across dataset_description.json, README, sourcedata/README, .nemar/metadata.json, and regenerated NeuralReport; documented Task B (Dataset_B.zip) auditory open-loop subset scope from the shared 30-person cohort, removed internal nm* cross-references, added root CC-BY-4.0 LICENSE and .gitattributes, scrubbed unchanged-signal phrasing, and unannexed .vhdr/.vmrk + derivatives/neuralreport/* to regular Git.
+  - Version in dataset_description.json set to 2.5.2 (was 2.5.1).
+
 2.5.1 2026-12-04
   - Prepare standalone NEMAR BIDS release of Dataset B (Open-loop) from Zenodo 10.5281/zenodo.23371567 (v2.5.0), add derivatives/neuralreport/ quality-control report, and reconcile standalone repository references in README and dataset_description.json.
 

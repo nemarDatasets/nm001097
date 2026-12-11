@@ -1,15 +1,15 @@
-# Motor BCI Dataset - Dataset B (Open-loop)
+# An annotated 32-channel EEG dataset of hand and ankle motor tasks for brain-computer interface feature-extraction benchmarking
 
 ## What this dataset is
 
-BIDS (raw) EEG dataset: Motor BCI Dataset - Dataset B (Open-loop). This deposit contains 30 participant(s); 180 EEG recording(s); task(s): lower, upper. Source record: https://zenodo.org/records/23371567.
+BIDS (`raw`) EEG dataset containing the **Task B (Dataset B: auditory open-loop task)** subset (`Dataset_B.zip`) of the Zenodo v2 BrainVision release (*"An annotated 32-channel EEG dataset of hand and ankle motor tasks for brain-computer interface feature-extraction benchmarking"*, Version 2, `doi:10.5281/zenodo.23371567`, https://zenodo.org/records/23371567). This deposit contains 30 participant(s); 180 EEG recording(s); task(s): lower, upper. Source record: https://zenodo.org/records/23371567.
 EEG recordings from 30 healthy volunteers performing the **open-loop** stage of a
 simulated motor-rehabilitation BCI protocol, collected at the Centro de Ingeniería en
 Rehabilitación e Investigación Neuromusculares y Sensoriales (CIRINS), Facultad de
 Ingeniería, Universidad Nacional de Entre Ríos (FIUNER), Argentina.
 
 This is one of three sibling BIDS datasets from the same participants and the same
-~2-hour recording session; companion tasks Dataset A (calibration, nm001095) and Dataset C (closed-loop, nm001098) along with the top-level overview README are archived in the parent Zenodo release (https://zenodo.org/records/23371567).
+~2-hour recording session; Task B is the auditory open-loop task, drawn from the **same 30-person acquisition cohort** and same ~2-hour recording session as companion Tasks A (calibration) and C (closed-loop) — not a separate participant cohort. Companion task archives (`Dataset_A.zip`, `Dataset_C.zip`) and the top-level overview README are archived in the upstream Zenodo v2 release (https://zenodo.org/records/23371567, `doi:10.5281/zenodo.23371567`).
 
 ## Participants
 
@@ -105,11 +105,11 @@ ClinicalTrials.gov (NCT06861517).
 
 ## Citation and contact
 
-Quiroga Forero, Alejandro, Acevedo, Rubén Carlos, Rufiner, Hugo Leonardo. "Motor BCI Dataset - Dataset B (Open-loop)". https://zenodo.org/records/23371567. This deposit is a signal-identical BIDS conversion of that release.
+Quiroga Forero, Alejandro, Acevedo, Rubén Carlos, Rufiner, Hugo Leonardo. "An annotated 32-channel EEG dataset of hand and ankle motor tasks for brain-computer interface feature-extraction benchmarking" (Version 2, Zenodo, https://doi.org/10.5281/zenodo.23371567, CC-BY-4.0; this deposit contains Dataset_B.zip: Task B auditory open-loop subset).
 
 ## Conversion
 
-Converted to BIDS EEG (`DatasetType`: `raw`) using Manual BIDS conversion without altering the underlying signal values.
+Converted to BIDS EEG (`DatasetType`: `raw`) using Manual BIDS conversion with BrainVision float32 sidecar/channel metadata packaged for BIDS.
 
 ## Licence and ethics status (2026-12-04)
 
@@ -118,4 +118,4 @@ Converted to BIDS EEG (`DatasetType`: `raw`) using Manual BIDS conversion withou
 
 ## At a glance
 
-- 30 participant(s); 180 EEG recording(s); task(s): lower, upper (conversion is signal-identical; details in Conversion above).
+- 30 participant(s); 180 EEG recording(s); task(s): lower, upper.
