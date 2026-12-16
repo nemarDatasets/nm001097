@@ -3,11 +3,11 @@
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "EthicsApprovals": [
-    "Approved by the Central Bioethics Committee of the Province of Entre Ríos, Argentina. Listed in the Argentine National Registry of Health Research under number IS004678. Registered at ClinicalTrials.gov under identifier NCT06861517."
+    "Approved by the Central Bioethics Committee of the Province of Entre R\u00edos, Argentina. Listed in the Argentine National Registry of Health Research under number IS004678. Registered at ClinicalTrials.gov under identifier NCT06861517."
   ],
   "Funding": [
-    "Universidad Nacional de Entre Ríos (UNER), PID-UNER 6235",
-    "Agencia Nacional de Promoción Científica y Tecnológica (ANPCyT), PICT 2017-4596"
+    "Universidad Nacional de Entre R\u00edos (UNER), PID-UNER 6235",
+    "Agencia Nacional de Promoci\u00f3n Cient\u00edfica y Tecnol\u00f3gica (ANPCyT), PICT 2017-4596"
   ],
   "GeneratedBy": [
     {
@@ -23,10 +23,10 @@
     }
   ],
   "License": "CC-BY-4.0",
-  "Version": "2.5.2",
+  "Version": "2.5.3",
   "Authors": [
     "Quiroga Forero, Alejandro",
-    "Acevedo, Rubén Carlos",
+    "Acevedo, Rub\u00e9n Carlos",
     "Rufiner, Hugo Leonardo"
   ],
   "ReferencesAndLinks": [
