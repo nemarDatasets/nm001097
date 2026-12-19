@@ -3,11 +3,11 @@
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "EthicsApprovals": [
-    "Approved by the Central Bioethics Committee of the Province of Entre R\u00edos, Argentina. Listed in the Argentine National Registry of Health Research under number IS004678. Registered at ClinicalTrials.gov under identifier NCT06861517."
+    "Approved by the Central Bioethics Committee of the Province of Entre Ríos, Argentina. Listed in the Argentine National Registry of Health Research under number IS004678. Registered at ClinicalTrials.gov under identifier NCT06861517."
   ],
   "Funding": [
-    "Universidad Nacional de Entre R\u00edos (UNER), PID-UNER 6235",
-    "Agencia Nacional de Promoci\u00f3n Cient\u00edfica y Tecnol\u00f3gica (ANPCyT), PICT 2017-4596"
+    "Universidad Nacional de Entre Ríos (UNER), PID-UNER 6235",
+    "Agencia Nacional de Promoción Científica y Tecnológica (ANPCyT), PICT 2017-4596"
   ],
   "GeneratedBy": [
     {
@@ -26,12 +26,13 @@
   "Version": "2.5.3",
   "Authors": [
     "Quiroga Forero, Alejandro",
-    "Acevedo, Rub\u00e9n Carlos",
+    "Acevedo, Rubén Carlos",
     "Rufiner, Hugo Leonardo"
   ],
   "ReferencesAndLinks": [
     "https://zenodo.org/records/23371567",
     "https://doi.org/10.5281/zenodo.23371567"
   ],
-  "HowToAcknowledge": "Please cite Quiroga Forero, A., Acevedo, R. C., & Rufiner, H. L. (2026). \"An annotated 32-channel EEG dataset of hand and ankle motor tasks for brain-computer interface feature-extraction benchmarking.\" (Version 2). Zenodo. https://doi.org/10.5281/zenodo.23371567."
+  "HowToAcknowledge": "Please cite Quiroga Forero, A., Acevedo, R. C., & Rufiner, H. L. (2026). \"An annotated 32-channel EEG dataset of hand and ankle motor tasks for brain-computer interface feature-extraction benchmarking.\" (Version 2). Zenodo. https://doi.org/10.5281/zenodo.23371567.",
+  "DatasetDOI": "10.82901/nemar.nm001097"
 }
